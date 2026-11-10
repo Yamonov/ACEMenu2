@@ -7,6 +7,30 @@
         <description>ACEMenu Plus update feed</description>
         <language>ja</language>
         <item>
+            <title>Version 3.4.1</title>
+            <description xml:lang="en"><![CDATA[
+<h1>Version 3.4.1</h1>
+<ul>
+  <li>Added compatibility with the menu bar changes in macOS Golden Gate.
+    <ul><li>Fixed an issue where third-party menu bar utilities could hide the ACEMenu Plus item.</li></ul>
+  </li>
+</ul>
+]]></description>
+            <description xml:lang="ja"><![CDATA[
+<h1>Version 3.4.1</h1>
+<ul>
+  <li>GoldenGateのメニューバー仕様に対応しました。
+    <ul><li>サードパーティーのメニューバーユーティリティーで非表示になる問題を修正</li></ul>
+  </li>
+</ul>
+]]></description>
+            <pubDate>Wed, 11 Nov 2026 03:30:50 +0900</pubDate>
+            <sparkle:version>388</sparkle:version>
+            <sparkle:shortVersionString>3.4.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Yamonov/ACEMenu2/releases/download/v3.4.1/ACEMenuPlus-3.4.1.zip" type="application/octet-stream" sparkle:edSignature="X+a+RwoB73Y0yB8ypCCOCEJrziiy00D58qtAn+ermH1E6brzhVJj2xNE4LKdlIHsQLbJr8iWZ4YTC0tbM6zDBw==" length="10876130"/>
+        </item>
+        <item>
             <title>Version 3.4</title>
             <description xml:lang="en"><![CDATA[
 <h1>Version 3.4</h1>
