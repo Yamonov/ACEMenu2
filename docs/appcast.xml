@@ -7,6 +7,26 @@
         <description>ACEMenu Plus update feed</description>
         <language>ja</language>
         <item>
+            <title>Version 3.4.2</title>
+            <description xml:lang="en"><![CDATA[
+<h1>Version 3.4.2</h1>
+<ul>
+  <li>Refined the UI to make the major version easier to read.</li>
+</ul>
+]]></description>
+            <description xml:lang="ja"><![CDATA[
+<h1>Version 3.4.2</h1>
+<ul>
+  <li>UIを調整し、メジャーバージョンを分かりやすくしました</li>
+</ul>
+]]></description>
+            <pubDate>Wed, 11 Nov 2026 11:17:16 +0900</pubDate>
+            <sparkle:version>389</sparkle:version>
+            <sparkle:shortVersionString>3.4.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Yamonov/ACEMenu2/releases/download/v3.4.2/ACEMenuPlus-3.4.2.zip" type="application/octet-stream" sparkle:edSignature="C7jxt2qrwYfeHX6hghXdIi7gBD8g3cZvaY5awj9RRo95mxyTv+Qr72z3Q41yeWv655sSC6C1lQYTZ5NCcZilBg==" length="10881969"/>
+        </item>
+        <item>
             <title>Version 3.4.1</title>
             <description xml:lang="en"><![CDATA[
 <h1>Version 3.4.1</h1>
