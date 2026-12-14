@@ -7,6 +7,52 @@
         <description>ACEMenu Plus update feed</description>
         <language>ja</language>
         <item>
+            <title>Version 3.5.1</title>
+            <description xml:lang="en"><![CDATA[
+<h1>Version 3.5.1</h1>
+<ul>
+  <li>Improved how ACEMenu Plus reads the ACE cache file
+    <ul>
+    <li>Fixed an issue that could prevent ACEMenu Plus from recognizing Adobe applications installed on external drives or in other locations</li>
+    <li>Fixed incorrect application names or versions caused by certain installation folder names</li>
+    <li>Fixed an issue that could truncate color settings preset names</li>
+    <li>Fixed an issue that could cause entries to be missing when the ACE cache file was read while it was being written</li>
+    </ul>
+  </li>
+    <li>Added safeguards when deleting the ACE cache file</li>
+    <li>Fixed an issue that could leave old update information on screen after a script was replaced at the same location</li>
+    <li>You can now see in Settings when “Launch at Login” is awaiting approval in macOS</li>
+    <li>Fixed an issue that could leave the app stuck on “Checking for updates” when an update check could not start</li>
+    <li>Fixed some alerts appearing in Japanese when using the app in English</li>
+    <li>Updated Sparkle, the framework used for automatic app updates, to 2.11.0</li>
+</ul>
+]]></description>
+            <description xml:lang="ja"><![CDATA[
+<h1>Version 3.5.1</h1>
+<ul>
+  <li>ACEキャッシュファイルの読み込み処理を改善しました
+    <ul>
+    <li>外付けディスクなどにインストールされたAdobeアプリケーションを正しく認識できない場合がある問題を修正</li>
+    <li>インストール先のフォルダ名によって、アプリケーション名やバージョンを誤認識する問題を修正</li>
+    <li>カラー設定プリセット名が途中で切れて表示される場合がある問題を修正</li>
+    <li>ACEキャッシュファイルの書き込み中に、一部の項目が欠けた状態で読み込まれる問題を修正</li>
+    </ul>
+  </li>
+    <li>ACEキャッシュファイルの削除処理の安全性を向上しました</li>
+    <li>スクリプトを同じ場所で差し替えた際に、以前の更新情報が残る場合がある問題を修正しました</li>
+    <li>環境設定の「ログイン時に起動する」がmacOSの承認待ちの場合、その旨を表示するようにしました</li>
+    <li>アプリのアップデート確認を開始できない場合に「確認中」のままになる問題を修正しました</li>
+    <li>英語環境で一部の警告メッセージが日本語で表示される問題を修正しました</li>
+    <li>アプリの自動アップデートに使用するSparkleを2.11.0に更新しました</li>
+</ul>
+]]></description>
+            <pubDate>Tue, 15 Dec 2026 00:11:47 +0900</pubDate>
+            <sparkle:version>525</sparkle:version>
+            <sparkle:shortVersionString>3.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Yamonov/ACEMenu2/releases/download/v3.5.1/ACEMenuPlus-3.5.1.zip" type="application/octet-stream" sparkle:edSignature="tqya3XGIKy5p4bE9XmAPgoQ75ktKW40dgKZnAWfFmrZYGkub+rldJPershjrhkHsW6e0AAGHYp8yIuTVylS5DA==" length="9585639"/>
+        </item>
+        <item>
             <title>Version 3.5.0</title>
             <description xml:lang="en"><![CDATA[
 <h1>Version 3.5.0</h1>
