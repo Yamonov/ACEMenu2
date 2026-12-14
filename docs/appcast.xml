@@ -7,6 +7,40 @@
         <description>ACEMenu Plus update feed</description>
         <language>ja</language>
         <item>
+            <title>Version 3.5.0</title>
+            <description xml:lang="en"><![CDATA[
+<h1>Version 3.5.0</h1>
+<ul>
+  <li>Reduced CPU usage while ACEMenu Plus runs in the menu bar and when switching between apps.</li>
+  <li>Redesigned Settings.</li>
+  <li>You can now hide the color settings preset name in the menu bar.</li>
+  <li>Improved color settings sync detection and added a distinct status when synchronization cannot be verified.</li>
+  <li>You can now copy the contents of ACEList as tab-separated text (TSV).</li>
+  <li>Improved script updates and integration with Scripta!</li>
+  <li>Updated SCRIPTMETAKit to 2.1.3.</li>
+  <li>Fixed minor bugs and improved stability.</li>
+</ul>
+]]></description>
+            <description xml:lang="ja"><![CDATA[
+<h1>Version 3.5.0</h1>
+<ul>
+  <li>内部処理を全面的に見直し、常駐時やアプリケーション切り替え時のCPU負荷を軽減しました</li>
+  <li>環境設定のUIを刷新しました</li>
+  <li>メニューバーのカラー設定プリセット名を非表示にできるようにしました</li>
+  <li>カラー設定の同期判定を改善し、同期を確認できない場合を区別して表示するようにしました</li>
+  <li>ACEListの内容をTSV形式でコピーできるようにしました</li>
+  <li>スクリプト更新機能とScripta!との連携を改善しました</li>
+  <li>SCRIPTMETAKitを2.1.3に更新しました</li>
+  <li>その他、細かな不具合の修正と安定性の向上</li>
+</ul>
+]]></description>
+            <pubDate>Mon, 14 Dec 2026 18:33:32 +0900</pubDate>
+            <sparkle:version>509</sparkle:version>
+            <sparkle:shortVersionString>3.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Yamonov/ACEMenu2/releases/download/v3.5.0/ACEMenuPlus-3.5.0.zip" type="application/octet-stream" sparkle:edSignature="ElG0ELpcA3Z08aD28Kh5MEIKzoxwJer6zHPwyGFfmmrfxDHmKZuP1l6HqABijih0fXLNSjK+z6P8A83iss0hCg==" length="9563953"/>
+        </item>
+        <item>
             <title>Version 3.4.2</title>
             <description xml:lang="en"><![CDATA[
 <h1>Version 3.4.2</h1>
