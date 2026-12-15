@@ -7,6 +7,58 @@
         <description>ACEMenu Plus update feed</description>
         <language>ja</language>
         <item>
+            <title>Version 3.6.0</title>
+            <description xml:lang="en"><![CDATA[
+<h1>Version 3.6.0</h1>
+<ul>
+<li>Improved how ACEMenu Plus determines whether color settings are synchronized
+<ul>
+<li>“Sync pending” indicates that an application may still be waiting to apply color settings changed in Adobe Bridge</li>
+<li>A clock icon appears in the menu and menu bar for applications with a pending change</li>
+<li>When no color settings are set in Bridge, ACEMenu Plus checks whether the other applications agree</li>
+<li>When the other applications share the same color settings and their records are newer than the one for Bridge, the menu shows “Synchronized (excluding Bridge)”</li>
+<li>Excluded Illustrator’s helper process (AIRobin) from synchronization checks</li>
+<li>Fixed an issue that could cause different color settings to be treated as identical when their localized preset names matched</li>
+</ul></li>
+<li>Improved the display when multiple versions of InDesign are running
+<ul>
+<li>“⚠️Shared” appears next to the preset name when a version uses the color settings record of another version in the ACE cache file</li>
+</ul></li>
+<li>Improved how ACEMenu Plus distinguishes installations of the same application version on different drives and displays the selected default</li>
+<li>Improved how ACEMenu Plus reads the ACE cache file to avoid using incomplete data while the file is being written</li>
+<li>Reduced the chance of delays when opening the menu while ACEMenu Plus accesses external drives</li>
+<li>Fixed an issue that could leave outdated information on screen when checking an individual script for updates after replacing or deleting the file or changing the target of a Finder alias</li>
+</ul>
+]]></description>
+            <description xml:lang="ja"><![CDATA[
+<h1>Version 3.6.0</h1>
+<ul>
+<li>カラー設定の同期判定を大幅に改善しました
+<ul>
+<li>Adobe Bridgeで変更したカラー設定が、各アプリケーションに反映されるまでの状態を「同期反映待ち」として表示するようにしました</li>
+<li>同期反映待ちのアプリケーションには、メニューとメニューバーに時計アイコンを表示します</li>
+<li>Bridgeのカラー設定が未設定の場合は、他のアプリケーションのカラー設定から同期状態を判定するようにしました</li>
+<li>Bridge以外のアプリケーションが同じカラー設定に変更されている場合は、「同期しています（Bridgeを除く）」と表示するようにしました</li>
+<li>Illustratorの補助プロセス（AIRobin）を同期判定の対象から除外しました</li>
+<li>カラー設定プリセット名のローカライズによって、異なる設定を同一と判定する場合がある問題を修正しました</li>
+</ul></li>
+<li>複数のバージョンのInDesignを起動している場合の表示を改善しました
+<ul>
+<li>ACEキャッシュファイルのカラー設定情報を他のバージョンと共有している場合、プリセット名の横に「⚠️共有」と表示します</li>
+</ul></li>
+<li>同じバージョンのアプリケーションを複数のディスクにインストールしている場合の識別とデフォルト表示を改善しました</li>
+<li>ACEキャッシュファイルの書き込み途中のデータを読み込まないよう、読み込み処理をさらに改善しました</li>
+<li>外付けディスクなどへのアクセスによって、メニューの表示が遅れる可能性を軽減しました</li>
+<li>スクリプトの個別アップデート確認時に、ファイルの差し替えや削除、エイリアスの参照先の変更によって、以前の更新情報が残る場合がある問題を修正しました</li>
+</ul>
+]]></description>
+            <pubDate>Tue, 15 Dec 2026 14:25:31 +0900</pubDate>
+            <sparkle:version>532</sparkle:version>
+            <sparkle:shortVersionString>3.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Yamonov/ACEMenu2/releases/download/v3.6.0/ACEMenuPlus-3.6.0.zip" type="application/octet-stream" sparkle:edSignature="IUjQTudn0o0ml5YWt5nEAby0Dgt3JrfUKnLfe+AnuDz+ed9shJF6w/4VWPZNcfZcggGdvxHdZFJY7C+VltNDCQ==" length="9636712"/>
+        </item>
+        <item>
             <title>Version 3.5.1</title>
             <description xml:lang="en"><![CDATA[
 <h1>Version 3.5.1</h1>
